@@ -6,14 +6,14 @@ This wiki is mostly based on the [VB Sacred Tech Scroll](https://www.planetvb.co
 
 [Cart & ROM Format](cart_rom_format)
 
-[CPU Memory Map](../cpu_mem_map)
+[CPU Memory Map](cpu_mem_map)
 
-[Virtual Image Processor (VIP)](../vip)
+[Virtual Image Processor (VIP)](vip)
 
-[Virtual Sound Unit (VSU)](../vsu)
+[Virtual Sound Unit (VSU)](vsu)
 
-[Hardware Control Registers](../hardware_reg)
+[Hardware Control Registers](hardware_reg)
 
-[CPU V810 Family Microprocessor](../cpu)
+[CPU V810 Family Microprocessor](cpu)
 
-[System Reset](../reset)
+[System Reset](reset)
