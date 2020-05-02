@@ -4,7 +4,7 @@ This wiki is mostly based on the [VB Sacred Tech Scroll](https://www.planetvb.co
 
 ## Virtual Boy Hadrware Specifications
 
-[Cart & ROM Format](../cart_rom_format)
+[Cart & ROM Format](cart_rom_format)
 
 [CPU Memory Map](../cpu_mem_map)
 
